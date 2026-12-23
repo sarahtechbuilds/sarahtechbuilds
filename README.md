@@ -6,7 +6,7 @@
 
 ### Software Engineer | .NET & MERN Stack Developer | Product Manager | Product Owner
 
-Software Engineer & Also experienced in Product Management and Product Ownership, bridging technical development with product delivery.
+Software Engineer, also experienced in Product Management and Product Ownership, bridging technical development with product delivery.
 
 - **Development:** .NET, C#, React.js, Node.js, MongoDB
 - **Other Expertise:** Product Management, Product Ownership, API Development
