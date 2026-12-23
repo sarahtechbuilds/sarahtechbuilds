@@ -6,7 +6,7 @@
 
 ### Software Engineer | .NET & MERN Stack Developer | Product Manager | Product Owner
 
-Software Engineer specializing in .NET, MERN Stack, and modern web development. Also experienced in Product Management and Product Ownership, bridging technical development with product delivery.
+Software Engineer & Also experienced in Product Management and Product Ownership, bridging technical development with product delivery.
 
 - **Development:** .NET, C#, React.js, Node.js, MongoDB
 - **Other Expertise:** Product Management, Product Ownership, API Development
@@ -16,5 +16,5 @@ Software Engineer specializing in .NET, MERN Stack, and modern web development. 
 
 ### Connect With Me
 
-- **Company:** [Seraphics Code](https://seraphicscode.com/)
+- **Company:** [Seraphics Code](https://seraphicxcode.com/)
 - **GitHub:** [@sarahtechbuilds](https://github.com/sarahtechbuilds)
