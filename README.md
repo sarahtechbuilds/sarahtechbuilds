@@ -1,16 +1,29 @@
-<!-- Hero Section -->
-<p align="center">
-  <img src="image.png" alt="Sara Saleem Poster" style="width:100%; max-width:1200px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.2);"/>
-</p>
 
-<h1 align="center" style="margin-top:20px;">International Certified Full Stack Developer & MERN ML Engineer</h1>
 
-<p align="center" style="font-size:18px; line-height:1.6; max-width:900px; margin:auto;">
-I am <strong>Sara Saleem</strong>, Full-Stack MERN Developer & Debugging Expert. Masters in IT, CM Punjab Merit Scholar. Built 12+ live web apps (React, Node.js, MongoDB) like <a href="https://accelerate.veevotech.com/index" target="_blank">Accelerate</a>, SkyTrack AI, Mercedes & Binance Clones. Fixed 200+ bugs in frontend, backend & APIs. Deployed on Vercel/Netlify. 50K+ lines of clean JS. Lecturer & MERN Dev at veevotech.com. Trusted by clients in 15+ countries.
-</p>
+\<!-- Hero Section -->
 
-<p align="center" style="margin-top:30px;">
-  <a href="https://sarasaleem.vercel.app/" target="_blank" style="background-color:#FF4C29; color:white; padding:15px 30px; font-size:18px; border-radius:10px; text-decoration:none; font-weight:bold;">
-    Learn More About Me
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="image.png" alt="Sara Saleem" style="width:100%; max-width:1200px; border-radius:15px;"/>
+\</p>
+
+\<h1 align="center">Sara Saleem\</h1>
+
+\<h3 align="center">Software Engineer | .NET & MERN Stack Developer | Product Manager | Product Owner\</h3>
+
+\<p align="center"> Software Engineer working with .NET, MERN Stack, and modern web technologies. Experienced in frontend and backend development, API integration, database management, and software deployment, with additional experience in Product Management and Product Ownership. \</p>
+
+\<p align="center">
+\<strong>5+ Projects\</strong> \&nbsp; | \&nbsp;
+\<strong>5+ Countries\</strong> \&nbsp; | \&nbsp;
+\<strong>CM Punjab Merit Scholar\</strong>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://seraphicscode.com/](https://seraphicscode.com/)" target="\_blank">
+&#x20;   \<strong>Seraphics Code\</strong>
+&#x20; \</a>
+&#x20; \&nbsp; | \&nbsp;
+&#x20; \<a href="[https://github.com/sara067376](https://github.com/sara067376)" target="\_blank">
+&#x20;   \<strong>GitHub\</strong>
+&#x20; \</a>
+\</p>
